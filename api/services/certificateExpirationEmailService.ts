@@ -226,7 +226,7 @@ export async function sendExpirationReminderEmail(
     </div>
     
     <div style="background: #f8f9fa; padding: 30px; text-align: center; font-size: 14px; color: #6b7280; border-top: 1px solid #e5e7eb;">
-      <p><strong>CSOAI - Council of AIs</strong></p>
+      <p><strong>CSOAI - Council of AI</strong></p>
       <p>AI Safety & Governance Platform</p>
       <p style="margin-top: 15px; font-size: 12px;">
         This email was sent to ${to} because you have a certificate expiring soon.<br>
