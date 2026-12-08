@@ -28,7 +28,7 @@ This is a TYPO in the site title. Should be:
 | Three pillars | Watchdog, Scholarship, CEASAI Standard | ☐ |
 | Partner logos | Terranova, CSOAI | ☐ |
 | CTAs working | Get Certified, Get Licensed, Learn More | ☐ |
-| James Castle mentioned | Co-Founder & Chairman | ☐ |
+| former external advisor (severed) mentioned | Co-Founder & Chairman | ☐ |
 | Nicholas Templeman | Founder & Executive Director | ☐ |
 | Mobile responsive | Test on phone | ☐ |
 
@@ -62,12 +62,12 @@ This is a TYPO in the site title. Should be:
 | The Maternal Covenant | Explained | ☐ |
 | Leadership section | Nick + James | ☐ |
 | Nicholas Templeman bio | Founder & Executive Director | ☐ |
-| James Castle bio | Co-Founder & Chairman | ☐ |
+| former external advisor (severed) bio | Co-Founder & Chairman | ☐ |
 | Strategic Alliance section | Terranova/CSOAI/4MQ | ☐ |
 | Company registration | CSOAI Ltd (UK) | ☐ |
 
 **CRITICAL UPDATES NEEDED:**
-- [ ] Add James Castle as Co-Founder & Chairman
+- [ ] Add former external advisor (severed) as Co-Founder & Chairman
 - [ ] Add Terranova partnership details
 - [ ] Add Council of AI (CSOAI Ltd) reach
 - [ ] Add 4MQ Protocol integration
@@ -126,7 +126,7 @@ This is a TYPO in the site title. Should be:
 |---------|-------------|-------|
 | Overview | What the Council does | ☐ |
 | Member list | 24 members | ☐ |
-| James Castle | Co-Founder & Chairman | ☐ |
+| former external advisor (severed) | Co-Founder & Chairman | ☐ |
 | Dr. Richard Y Kim | 4MQ Protocol | ☐ |
 | Dr. Cari Miller | IEEE P3119, ForHumanity | ☐ |
 | Stephen J. Tonna | SAS, Training Director | ☐ |
@@ -351,9 +351,9 @@ ethics, and governance.
 ```
 
 ## 🔴 CRITICAL - Leadership Updates
-**Add James Castle:**
+**Add former external advisor (severed):**
 ```
-James Castle — Co-Founder & Chairman
+former external advisor (severed) — Co-Founder & Chairman
 
 CEO & CSO, Terranova Aerospace and Defense Group
 Executive Director & Chairperson, CSOAI
@@ -478,7 +478,7 @@ Add credibility markers:
 
 ### 🔴 CRITICAL FIXES
 1. [ ] Fix "COAI" typo → "CSOAI" in page title
-2. [ ] Add James Castle to leadership/about section
+2. [ ] Add former external advisor (severed) to leadership/about section
 3. [ ] Add partnership announcement banner to homepage
 4. [ ] Add Terranova and CSOAI mentions
 5. [ ] Update Nicholas Templeman title to include Terranova/CSOAI roles

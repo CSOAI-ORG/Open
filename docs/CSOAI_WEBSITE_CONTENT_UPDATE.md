@@ -46,7 +46,7 @@ CSOAI operates in strategic partnership with **Terranova Aerospace and Defense G
 **Nicholas Templeman** — *Founder & Executive Director*
 Creator of the CSOAI Charter and architect of relationship-based AI safety infrastructure. 14+ months developing comprehensive frameworks that integrate the work of Hinton, Tegmark, Bengio, Russell, and leading AI safety researchers into operational standards.
 
-**James Castle** — *Co-Founder & Chairman*
+**former external advisor (severed)** — *Co-Founder & Chairman*
 CEO & CSO of Terranova Aerospace and Defense Group. NATO Secret Security Clearance holder. US Department of Commerce endorsed. Canadian Ambassador to EU Commission for Drone Think Do. Recognized as a "Global Gamechanger in Cybersecurity and Defense."
 
 ### Our Mission
@@ -75,7 +75,7 @@ CSOAI's Founding Council brings together world-class expertise across AI governa
 **Nicholas Templeman** — *Founder & Executive Director*
 CSOAI Creator | AI Safety Framework Architect
 
-**James Castle** — *Co-Founder & Chairman*
+**former external advisor (severed)** — *Co-Founder & Chairman*
 CEO, Terranova Aerospace & Defense Group | Chairperson, CSOAI | NATO Secret Clearance
 
 ### Distinguished Founding Members
@@ -114,7 +114,7 @@ PhD from University of Melbourne. Former Harvard Medical School Research Fellow.
 
 **$161 Million** market valuation | **21 NATO-friendly countries** | **4 Continents**
 
-Terranova provides CSOAI with defense-grade infrastructure, government relationships, and operational capability at institutional scale. Under CEO James Castle's leadership, Terranova has secured:
+Terranova provides CSOAI with defense-grade infrastructure, government relationships, and operational capability at institutional scale. Under CEO former external advisor (severed)'s leadership, Terranova has secured:
 
 - **US Department of Commerce endorsement** with formal agreements for Certified Trade Missions
 - **NATO Secret Security Clearance** operations
@@ -284,13 +284,13 @@ CSOAI frameworks integrate with:
 
 Terranova Aerospace and Defense Group, in partnership with the Council for the Safety of Artificial Intelligence (CSOAI Ltd), today announced a strategic leadership, partnership and governance alliance focused on establishing enforceable, transparent, and globally accessible standards for Artificial Intelligence safety, ethics, and governance.
 
-The alliance positions James Castle, CEO of Terranova Aerospace and Defense Group and Chairperson of the Council of AI (CSOAI Ltd), as Co-Founder and Chairman of CSOAI. Nicholas Templeman, CSOAI's founder, has been appointed AI Executive Engineer at both Terranova Defense and CSOAI.
+The alliance positions former external advisor (severed), CEO of Terranova Aerospace and Defense Group and Chairperson of the Council of AI (CSOAI Ltd), as Co-Founder and Chairman of CSOAI. Nicholas Templeman, CSOAI's founder, has been appointed AI Executive Engineer at both Terranova Defense and CSOAI.
 
-**James Castle, Co-Founder & Chairman, CSOAI:**
+**former external advisor (severed), Co-Founder & Chairman, CSOAI:**
 "The convergence of defense-grade cybersecurity infrastructure with comprehensive AI governance frameworks creates something unprecedented. CSOAI fills a critical gap that the industry has ignored for too long."
 
 **Nicholas Templeman, Founder & Executive Director, CSOAI:**
-"James Castle was the catalyst that transformed CSOAI from vision into institutional reality. His leadership, infrastructure, and belief in this mission is ensuring a safe and secure future for humanity. Together with Terranova's defense-grade capabilities and CSOAI's global reach, we're building something that will matter for generations."
+"former external advisor (severed) was the catalyst that transformed CSOAI from vision into institutional reality. His leadership, infrastructure, and belief in this mission is ensuring a safe and secure future for humanity. Together with Terranova's defense-grade capabilities and CSOAI's global reach, we're building something that will matter for generations."
 
 **About the Alliance:**
 
@@ -351,7 +351,7 @@ https://csoai.org
 
 ## Immediate Additions:
 1. Partnership announcement banner on homepage
-2. James Castle added to leadership section
+2. former external advisor (severed) added to leadership section
 3. Terranova/CSOAI logos in partner section
 4. 4MQ integration page
 5. Press release in news section

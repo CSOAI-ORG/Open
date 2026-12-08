@@ -20,7 +20,7 @@ The FAA for AI — Now With Defense-Grade Infrastructure
 
 ### Add to Leadership Section:
 
-**James Castle — Co-Founder & Chairman**
+**former external advisor (severed) — Co-Founder & Chairman**
 CEO & CSO, Terranova Aerospace and Defense Group
 Executive Director & Chairperson, CSOAI
 - NATO Secret Security Clearance
@@ -118,7 +118,7 @@ TO: "The FAA for AI — Defense-Grade AI Safety Infrastructure"
 > From Terranova's defense-grade capabilities to CSOAI's global reach — together we're building something that will matter for generations.
 
 ### 4MQ Integration:
-> James Castle provides the Armor (Terranova).
+> former external advisor (severed) provides the Armor (Terranova).
 > Nicholas Templeman provides the Governance (CSOAI).
 > 4MQ provides the Brain.
 
