@@ -36,7 +36,7 @@ export default function Partnership() {
       color: "from-red-500 to-orange-500"
     },
     {
-      name: "Cyber Security Global Alliance (CSGA)",
+      name: "Council of AI (CSOAI Ltd)",
       role: "The Global Reach",
       description: "International Coordination & Operations",
       details: [
@@ -99,7 +99,7 @@ export default function Partnership() {
       ]
     },
     {
-      title: "CSGA (Distribution)",
+      title: "CSOAI (Distribution)",
       description: "Global reach and compliance",
       responsibilities: [
         "Coordinate international operations",
@@ -124,7 +124,7 @@ export default function Partnership() {
     {
       date: "January 2026",
       title: "Strategic Alliance Announced",
-      description: "CSOAI, Terranova, and CSGA announce historic partnership to establish global AI safety standard"
+      description: "CSOAI (Council of AI) announce historic partnership to establish global AI safety standard"
     },
     {
       date: "Q1 2026",
@@ -134,7 +134,7 @@ export default function Partnership() {
     {
       date: "Q2 2026",
       title: "Global Operations Launch",
-      description: "CSGA begins coordinating operations across 21 NATO-friendly countries"
+      description: "CSOAI begins coordinating operations across 21 NATO-friendly countries"
     },
     {
       date: "Q3 2026",
@@ -192,7 +192,7 @@ export default function Partnership() {
           </button>
           <h1 className="text-5xl font-bold mb-4">Strategic Alliance</h1>
           <p className="text-xl text-slate-300 max-w-2xl">
-            CSOAI + Terranova + CSGA: Building the global standard for AI safety with defense-grade infrastructure and international reach.
+            CSOAI (Council of AI): Building the global standard for AI safety with defense-grade infrastructure and international reach.
           </p>
         </motion.div>
       </div>
@@ -245,7 +245,7 @@ export default function Partnership() {
             <p className="text-slate-400 text-sm text-center mt-2">Defense-Grade Infrastructure</p>
           </motion.div>
 
-          {/* CSGA Logo */}
+          {/* CSOAI Logo */}
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -255,11 +255,11 @@ export default function Partnership() {
             onClick={() => setShowCSGAModal(true)}
           >
             <img
-              src="/logo-csga.png"
-              alt="CSGA Logo"
+              src="/logo-csoai.png"
+              alt="CSOAI Logo"
               className="h-32 w-auto mb-4 object-contain"
             />
-            <h3 className="text-lg font-semibold text-center">Cyber Security Global Alliance</h3>
+            <h3 className="text-lg font-semibold text-center">Council of AI (CSOAI Ltd)</h3>
             <p className="text-slate-400 text-sm text-center mt-2">Global Operations & Reach</p>
           </motion.div>
         </div>
@@ -372,7 +372,7 @@ export default function Partnership() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl font-bold mb-4">Alliance Structure</h2>
-            <p className="text-xl text-slate-300">How CSOAI, Terranova, CSGA, and 4MQ work together</p>
+            <p className="text-xl text-slate-300">How CSOAI, Council of AI, and 4MQ work together</p>
           </motion.div>
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -639,7 +639,7 @@ export default function Partnership() {
         </div>
       )}
 
-      {/* CSGA Modal */}
+      {/* CSOAI Modal */}
       {showCSGAModal && (
         <div className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center p-4">
           <motion.div
@@ -650,8 +650,8 @@ export default function Partnership() {
             <div className="p-8">
               <div className="flex items-start justify-between mb-6">
                 <div>
-                  <img src="/logo-csga.png" alt="CSGA" className="h-16 w-auto mb-4" />
-                  <h2 className="text-3xl font-bold">Cyber Security Global Alliance</h2>
+                  <img src="/logo-csoai.png" alt="CSOAI" className="h-16 w-auto mb-4" />
+                  <h2 className="text-3xl font-bold">Council of AI (CSOAI Ltd)</h2>
                 </div>
                 <button
                   onClick={() => setShowCSGAModal(false)}
@@ -664,7 +664,7 @@ export default function Partnership() {
               <div className="space-y-4 text-slate-300">
                 <div>
                   <h3 className="text-lg font-semibold text-green-400 mb-2">Role: The Global Reach - International Operations</h3>
-                  <p>CSGA coordinates international operations and ensures compliance across diverse regulatory frameworks.</p>
+                  <p>CSOAI coordinates international operations and ensures compliance across diverse regulatory frameworks.</p>
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold text-green-400 mb-2">Capabilities</h3>
@@ -679,7 +679,7 @@ export default function Partnership() {
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold text-green-400 mb-2">Contact</h3>
-                  <p>operations@csga.global</p>
+                  <p>operations@csoai.global</p>
                 </div>
               </div>
             </div>

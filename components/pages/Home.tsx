@@ -1,6 +1,6 @@
 /*
  * CSOAI Landing Page - Strategic Partnership Announcement
- * Showcasing the alliance between CSOAI, Terranova, and CSGA
+ * Showcasing the alliance between CSOAI (Council of AI)
  * "The FAA for AI — Defense-Grade AI Safety Infrastructure"
  */
 
@@ -66,10 +66,10 @@ export default function Home() {
       link: "terranova-secdef.com"
     },
     {
-      name: "Cyber Security Global Alliance (CSGA)",
+      name: "Council of AI (CSOAI Ltd)",
       role: "The Global Reach",
       description: "Operations across 20+ countries and 6 continents",
-      link: "csga-global.org"
+      link: "csoai-global.org"
     },
     {
       name: "4MQ Protocol",
@@ -181,7 +181,7 @@ export default function Home() {
           <div className="flex items-center justify-between gap-4">
             <div>
               <h3 className="font-bold text-lg">🏛️ STRATEGIC ALLIANCE ANNOUNCED</h3>
-              <p className="text-sm text-blue-100">Terranova Aerospace and Defense Group + CSOAI + CSGA</p>
+              <p className="text-sm text-blue-100">Terranova Aerospace and Defense Group + CSOAI + CSOAI</p>
             </div>
             <Button
               variant="secondary"
@@ -453,7 +453,7 @@ export default function Home() {
               <h4 className="font-semibold mb-4">Partners</h4>
               <ul className="space-y-2 text-sm text-slate-400">
                 <li><a href="https://terranova-secdef.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">Terranova</a></li>
-                <li><a href="https://csga-global.org" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">CSGA</a></li>
+                <li><a href="https://councilof.ai" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">CSOAI</a></li>
                 <li><a href="https://4mq.org" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">4MQ Protocol</a></li>
               </ul>
             </div>

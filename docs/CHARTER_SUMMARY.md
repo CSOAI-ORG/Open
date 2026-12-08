@@ -97,7 +97,7 @@ PROSPERITY FUND
 ## Strategic Partners
 - **CSOAI:** Governance & Standards
 - **Terranova Aerospace:** Defense-Grade Infrastructure (NATO-certified, 21 countries, $161M scale)
-- **CSGA:** Global Operations & Reach
+- **CSOAI:** Global Operations & Reach
 
 ## Key Dates
 - **Charter Effective:** January 15, 2026

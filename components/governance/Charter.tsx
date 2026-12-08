@@ -125,7 +125,7 @@ export default function Charter() {
               The CSOAI Partnership Charter is a comprehensive 52-article framework designed to establish enforceable, transparent, and globally accessible standards for Artificial Intelligence safety, ethics, and governance. It represents the world's first institutional approach to unified AI safety across all sectors and geographies.
             </p>
             <p className="text-lg text-gray-600 leading-relaxed">
-              Developed through strategic partnership between CSOAI, Terranova Aerospace and Defense Group, and CSGA, the Charter creates a binding framework that integrates 50+ competing global standards into one coherent system, backed by Byzantine consensus mechanisms and real-time monitoring infrastructure.
+              Developed through strategic partnership between CSOAI (Council of AI), the Charter creates a binding framework that integrates 50+ competing global standards into one coherent system, backed by Byzantine consensus mechanisms and real-time monitoring infrastructure.
             </p>
           </motion.div>
 

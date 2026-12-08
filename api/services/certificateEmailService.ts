@@ -163,7 +163,7 @@ export async function sendCertificateEmail(data: CertificateEmailData) {
       <!-- Footer -->
       <div style="background: #1f2937; color: #9ca3af; padding: 25px 30px; text-align: center; font-size: 12px;">
         <p style="margin: 0 0 10px 0;">
-          CSOAI - Council of AIs | AI Safety & Governance Platform
+          CSOAI - Council of AI | AI Safety & Governance Platform
         </p>
         <p style="margin: 0;">
           © ${new Date().getFullYear()} CSOAI. All rights reserved.

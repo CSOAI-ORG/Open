@@ -57,7 +57,7 @@ The CSOAI website has been successfully deployed with a comprehensive Playwright
 - Hero section with 11 critical issues displays correctly
 - Byzantine Council visualization renders with smooth animations
 - Strategic alliance messaging prominently displayed
-- All partner logos (CSOAI, Terranova, CSGA) visible
+- All partner logos (CSOAI, Terranova, CSOAI) visible
 - Mobile responsiveness verified across breakpoints
 
 **Performance Metrics:**

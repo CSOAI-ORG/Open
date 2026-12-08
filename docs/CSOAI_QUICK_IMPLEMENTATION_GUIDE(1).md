@@ -9,7 +9,7 @@ Add announcement banner at top:
 
 ```
 🏛️ STRATEGIC ALLIANCE ANNOUNCED
-Terranova Aerospace and Defense Group + CSOAI + CSGA
+Terranova Aerospace and Defense Group + CSOAI + CSOAI
 The FAA for AI — Now With Defense-Grade Infrastructure
 [Read More →]
 ```
@@ -20,9 +20,9 @@ The FAA for AI — Now With Defense-Grade Infrastructure
 
 ### Add to Leadership Section:
 
-**James Castle — Co-Founder & Chairman**
+**former external advisor (severed) — Co-Founder & Chairman**
 CEO & CSO, Terranova Aerospace and Defense Group
-Executive Director & Chairperson, CSGA
+Executive Director & Chairperson, CSOAI
 - NATO Secret Security Clearance
 - US Department of Commerce endorsed
 - $161M defense infrastructure
@@ -30,11 +30,11 @@ Executive Director & Chairperson, CSGA
 
 ### Add New Section: "Our Strategic Alliance"
 
-> CSOAI operates in strategic partnership with Terranova Aerospace and Defense Group and the Cyber Security Global Alliance (CSGA), creating an unprecedented convergence of:
+> CSOAI operates in strategic partnership with Terranova Aerospace and Defense Group and the Council of AI (CSOAI Ltd), creating an unprecedented convergence of:
 >
 > **Terranova** — The Armor ($161M defense infrastructure)
 > **CSOAI** — The Governance (52-article Charter, certification standards)
-> **CSGA** — The Global Reach (20+ countries, 6 continents)
+> **CSOAI** — The Global Reach (20+ countries, 6 continents)
 > **4MQ** — The Brain (Cognitive operating system for AI analysts)
 
 ---
@@ -76,9 +76,9 @@ Executive Director & Chairperson, CSGA
 - Logo: [use provided Logo-01.png]
 - Link: terranova-secdef.com
 
-**Cyber Security Global Alliance**
+**Council of AI (CSOAI Ltd)**
 - Logo: [use provided CSGA_logo3.png]
-- Link: csga-global.org
+- Link: csoai-global.org
 
 **4MQ Protocol**
 - Link: 4mq.org
@@ -89,7 +89,7 @@ Executive Director & Chairperson, CSGA
 
 ### /partnership
 - Terranova partnership details
-- CSGA global reach
+- Council of AI (CSOAI Ltd) reach
 - BMCC/CUNY education partnership
 - The alliance architecture diagram
 
@@ -112,13 +112,13 @@ FROM: "The FAA for AI"
 TO: "The FAA for AI — Defense-Grade AI Safety Infrastructure"
 
 ### About Opening:
-> The Council for the Safety of Artificial Intelligence (CSOAI) is the world's first unified standards body for AI safety and governance — in strategic partnership with Terranova Aerospace and Defense Group and the Cyber Security Global Alliance.
+> The Council for the Safety of Artificial Intelligence (CSOAI) is the world's first unified standards body for AI safety and governance — in strategic partnership with Terranova Aerospace and Defense Group and the Council of AI (CSOAI Ltd).
 
 ### Partnership Value Prop:
-> From Terranova's defense-grade capabilities to CSGA's global reach — together we're building something that will matter for generations.
+> From Terranova's defense-grade capabilities to CSOAI's global reach — together we're building something that will matter for generations.
 
 ### 4MQ Integration:
-> James Castle provides the Armor (Terranova).
+> former external advisor (severed) provides the Armor (Terranova).
 > Nicholas Templeman provides the Governance (CSOAI).
 > 4MQ provides the Brain.
 
@@ -148,10 +148,10 @@ TO: "The FAA for AI — Defense-Grade AI Safety Infrastructure"
 ### Title Tags:
 - Home: "CSOAI — The FAA for AI | AI Safety Certification & Governance"
 - About: "About CSOAI | Strategic Partnership with Terranova Defense"
-- Partnership: "CSOAI Strategic Partners | Terranova | CSGA | 4MQ"
+- Partnership: "CSOAI Strategic Partners | Terranova | CSOAI | 4MQ"
 
 ### Meta Descriptions:
-- Include: "strategic partnership," "Terranova Defense," "CSGA," "$161M," "defense-grade"
+- Include: "strategic partnership," "Terranova Defense," "CSOAI," "$161M," "defense-grade"
 
 ---
 
@@ -159,7 +159,7 @@ TO: "The FAA for AI — Defense-Grade AI Safety Infrastructure"
 
 1. **CSOAI_WEBSITE_CONTENT_UPDATE.md** — Full content for all pages
 2. **This file** — Quick implementation reference
-3. **Partner logos** — Logo-01.png (Terranova), CSGA_logo3.png (CSGA)
+3. **Partner logos** — Logo-01.png (Terranova), CSGA_logo3.png (CSOAI)
 
 ---
 
