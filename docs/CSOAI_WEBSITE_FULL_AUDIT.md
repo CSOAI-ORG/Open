@@ -24,9 +24,9 @@ This is a TYPO in the site title. Should be:
 | Element | Should Have | Check |
 |---------|-------------|-------|
 | Hero headline | "The FAA for AI" or similar | ☐ |
-| Partnership announcement banner | Terranova + CSOAI + CSGA alliance | ☐ |
+| Partnership announcement banner | Terranova + CSOAI + CSOAI alliance | ☐ |
 | Three pillars | Watchdog, Scholarship, CEASAI Standard | ☐ |
-| Partner logos | Terranova, CSGA | ☐ |
+| Partner logos | Terranova, CSOAI | ☐ |
 | CTAs working | Get Certified, Get Licensed, Learn More | ☐ |
 | James Castle mentioned | Co-Founder & Chairman | ☐ |
 | Nicholas Templeman | Founder & Executive Director | ☐ |
@@ -35,7 +35,7 @@ This is a TYPO in the site title. Should be:
 **MISSING CONTENT TO ADD:**
 - [ ] Strategic partnership announcement banner
 - [ ] Terranova Aerospace and Defense Group mention
-- [ ] CSGA (Cyber Security Global Alliance) mention
+- [ ] CSOAI (Council of AI (CSOAI Ltd)) mention
 - [ ] 4MQ Protocol integration
 - [ ] Defense-grade infrastructure positioning
 - [ ] $161M institutional backing reference
@@ -63,13 +63,13 @@ This is a TYPO in the site title. Should be:
 | Leadership section | Nick + James | ☐ |
 | Nicholas Templeman bio | Founder & Executive Director | ☐ |
 | James Castle bio | Co-Founder & Chairman | ☐ |
-| Strategic Alliance section | Terranova/CSGA/4MQ | ☐ |
+| Strategic Alliance section | Terranova/CSOAI/4MQ | ☐ |
 | Company registration | CSOAI Ltd (UK) | ☐ |
 
 **CRITICAL UPDATES NEEDED:**
 - [ ] Add James Castle as Co-Founder & Chairman
 - [ ] Add Terranova partnership details
-- [ ] Add CSGA global reach
+- [ ] Add Council of AI (CSOAI Ltd) reach
 - [ ] Add 4MQ Protocol integration
 - [ ] Alliance architecture (Armor/Governance/Brain)
 
@@ -191,7 +191,7 @@ This is a TYPO in the site title. Should be:
 
 | Page | Purpose | Priority |
 |------|---------|----------|
-| /partnership | Terranova/CSGA alliance details | 🔴 HIGH |
+| /partnership | Terranova/CSOAI alliance details | 🔴 HIGH |
 | /4mq | 4MQ Protocol integration | 🔴 HIGH |
 | /press or /news | Press releases, announcements | 🔴 HIGH |
 | /frameworks | 52-article overview + 8 core frameworks | 🟡 MEDIUM |
@@ -208,7 +208,7 @@ This is a TYPO in the site title. Should be:
 | Logo on all pages | ☐ | |
 | Favicon shows CSOAI | ☐ | |
 | Consistent color scheme | ☐ | |
-| Partner logos present | ☐ | Terranova, CSGA |
+| Partner logos present | ☐ | Terranova, CSOAI |
 
 ## Brand Consistency
 | Element | Should Be | Check |
@@ -356,7 +356,7 @@ ethics, and governance.
 James Castle — Co-Founder & Chairman
 
 CEO & CSO, Terranova Aerospace and Defense Group
-Executive Director & Chairperson, CSGA
+Executive Director & Chairperson, CSOAI
 
 - NATO Secret Security Clearance
 - US Department of Commerce endorsed  
@@ -371,7 +371,7 @@ Nicholas Templeman — Founder & Executive Director
 
 Creator of the CSOAI Charter and architect of relationship-based 
 AI safety infrastructure. Also serves as AI Executive Engineer 
-at Terranova Defense and CSGA.
+at Terranova Defense and CSOAI.
 ```
 
 ## 🔴 CRITICAL - Alliance Architecture
@@ -389,7 +389,7 @@ CSOAI (The Governance)
 52-article Charter, Byzantine Council monitoring,
 EU AI Act compliance, certification standards
 
-CSGA (The Global Reach)
+CSOAI (The Global Reach)
 20+ countries, 6 continents, world's largest cyber defense hub
 
 4MQ (The Brain)
@@ -413,7 +413,7 @@ Stats to display:
 
 Add to footer or dedicated section:
 - Terranova Aerospace and Defense Group logo
-- CSGA logo
+- CSOAI logo
 - BMCC/CUNY logo (education partner)
 
 ## 🟢 NICE TO HAVE - Social Proof
@@ -466,7 +466,7 @@ Add credibility markers:
 | Partner | URL | Works? |
 |---------|-----|--------|
 | Terranova | terranova-secdef.com | ☐ |
-| CSGA | csga-global.org | ☐ |
+| CSOAI | csoai-global.org | ☐ |
 | 4MQ | 4mq.org | ☐ |
 | BMCC/CUNY | bmcc.cuny.edu | ☐ |
 
@@ -480,8 +480,8 @@ Add credibility markers:
 1. [ ] Fix "COAI" typo → "CSOAI" in page title
 2. [ ] Add James Castle to leadership/about section
 3. [ ] Add partnership announcement banner to homepage
-4. [ ] Add Terranova and CSGA mentions
-5. [ ] Update Nicholas Templeman title to include Terranova/CSGA roles
+4. [ ] Add Terranova and CSOAI mentions
+5. [ ] Update Nicholas Templeman title to include Terranova/CSOAI roles
 
 ### 🔴 NEW CONTENT
 6. [ ] Create /partnership page (or add section to /about)

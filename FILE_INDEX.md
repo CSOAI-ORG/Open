@@ -1,4 +1,4 @@
-# CSGA Platform Source - File Index
+# CSOAI Platform Source - File Index
 
 ## Quick Reference Guide
 
@@ -45,7 +45,7 @@ React UI components organized by feature
 | `auth/` | 7 | Authentication & login flows |
 | `training/` | 18 | Course delivery & learning components |
 | `certification/` | 17 | Exam & certificate management |
-| `casa/` | 7 | CASA certification specific features |
+| `casa/` | 7 | GSPC readiness assessment (measurement, not certification) specific features |
 | `council/` | 26 | Byzantine consensus & governance |
 | `compliance/` | 4 | Regulatory compliance tools |
 | `watchdog/` | 13 | AI safety incident tracking |
@@ -182,7 +182,7 @@ As the project grows:
 - **Files:** 13 components
 - **Features:** Incident reporting, analysis, remediation
 
-### CASA Certification
+### GSPC readiness assessment (measurement, not certification)
 - **Location:** `components/casa/`
 - **Files:** 7 components
 - **Features:** CASA-specific content and dashboards

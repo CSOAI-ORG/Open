@@ -30,7 +30,7 @@ Just as aviation has the FAA, finance has the SEC, and medicine has the FDA, art
 
 ### Our Strategic Alliance
 
-CSOAI operates in strategic partnership with **Terranova Aerospace and Defense Group** and the **Cyber Security Global Alliance (CSGA)**, creating an unprecedented convergence of AI governance expertise, defense-grade infrastructure, and global cybersecurity reach.
+CSOAI operates in strategic partnership with **Terranova Aerospace and Defense Group** and the **Council of AI (CSOAI Ltd)**, creating an unprecedented convergence of AI governance expertise, defense-grade infrastructure, and global cybersecurity reach.
 
 **The Alliance Architecture:**
 
@@ -38,7 +38,7 @@ CSOAI operates in strategic partnership with **Terranova Aerospace and Defense G
 |---------|------|------------|
 | **Terranova Aerospace & Defense** | The Armor | $161M defense infrastructure, US Dept. of Commerce endorsement, operations across 21 NATO-friendly countries |
 | **CSOAI** | The Governance | 52-article Charter, Byzantine Council monitoring, EU AI Act compliance, certification standards |
-| **CSGA** | The Global Reach | 20+ countries, 6 continents, world's largest cyber defense hub |
+| **CSOAI** | The Global Reach | 20+ countries, 6 continents, world's largest cyber defense hub |
 | **4MQ Protocol** | The Brain | Cognitive operating system for AI analysts, Human Firewall methodology |
 
 ### Leadership
@@ -76,7 +76,7 @@ CSOAI's Founding Council brings together world-class expertise across AI governa
 CSOAI Creator | AI Safety Framework Architect
 
 **James Castle** — *Co-Founder & Chairman*
-CEO, Terranova Aerospace & Defense Group | Chairperson, CSGA | NATO Secret Clearance
+CEO, Terranova Aerospace & Defense Group | Chairperson, CSOAI | NATO Secret Clearance
 
 ### Distinguished Founding Members
 **Dr. Richard Y Kim** — *Founding Council Member*
@@ -128,11 +128,11 @@ Terranova provides CSOAI with defense-grade infrastructure, government relations
 - C4ISR systems integration
 - Counter-UAS and autonomous systems
 
-### Cyber Security Global Alliance (CSGA)
+### Council of AI (CSOAI Ltd)
 
 **20+ Countries** | **6 Continents** | **World's Largest Cyber Defense Hub**
 
-CSGA extends CSOAI's global reach through:
+CSOAI extends CSOAI's global reach through:
 - International offices across Europe, Africa, Asia-Pacific, and the Americas
 - Strategic partnerships with BMCC-CUNY, Applied Technology Academy, Ontario Aerospace Council
 - Development of the US DoD CMMC 1.0 program (co-founder Dr. Chris Golden)
@@ -284,20 +284,20 @@ CSOAI frameworks integrate with:
 
 Terranova Aerospace and Defense Group, in partnership with the Council for the Safety of Artificial Intelligence (CSOAI Ltd), today announced a strategic leadership, partnership and governance alliance focused on establishing enforceable, transparent, and globally accessible standards for Artificial Intelligence safety, ethics, and governance.
 
-The alliance positions James Castle, CEO of Terranova Aerospace and Defense Group and Chairperson of the Cyber Security Global Alliance (CSGA), as Co-Founder and Chairman of CSOAI. Nicholas Templeman, CSOAI's founder, has been appointed AI Executive Engineer at both Terranova Defense and CSGA.
+The alliance positions James Castle, CEO of Terranova Aerospace and Defense Group and Chairperson of the Council of AI (CSOAI Ltd), as Co-Founder and Chairman of CSOAI. Nicholas Templeman, CSOAI's founder, has been appointed AI Executive Engineer at both Terranova Defense and CSOAI.
 
 **James Castle, Co-Founder & Chairman, CSOAI:**
 "The convergence of defense-grade cybersecurity infrastructure with comprehensive AI governance frameworks creates something unprecedented. CSOAI fills a critical gap that the industry has ignored for too long."
 
 **Nicholas Templeman, Founder & Executive Director, CSOAI:**
-"James Castle was the catalyst that transformed CSOAI from vision into institutional reality. His leadership, infrastructure, and belief in this mission is ensuring a safe and secure future for humanity. Together with Terranova's defense-grade capabilities and CSGA's global reach, we're building something that will matter for generations."
+"James Castle was the catalyst that transformed CSOAI from vision into institutional reality. His leadership, infrastructure, and belief in this mission is ensuring a safe and secure future for humanity. Together with Terranova's defense-grade capabilities and CSOAI's global reach, we're building something that will matter for generations."
 
 **About the Alliance:**
 
 The partnership combines:
 - Terranova's $161M defense infrastructure and government endorsements
 - CSOAI's 52-article governance Charter and certification standards
-- CSGA's global presence across 20+ countries on 6 continents
+- CSOAI's global presence across 20+ countries on 6 continents
 - The 4MQ Protocol's cognitive training frameworks
 
 **What's Coming:**
@@ -320,7 +320,7 @@ https://csoai.org
 
 **Strategic Partners:**
 - Terranova Aerospace and Defense Group — terranova-secdef.com
-- Cyber Security Global Alliance — csga-global.org
+- Council of AI (CSOAI Ltd) — csoai-global.org
 - 4MQ Protocol — 4mq.org
 
 **Regulatory Frameworks:**
@@ -334,14 +334,14 @@ https://csoai.org
 
 ## Homepage Meta
 **Title:** CSOAI — The FAA for AI | AI Safety Certification & Governance
-**Description:** The Council for the Safety of Artificial Intelligence. World's first unified standards body for AI safety and governance. In strategic partnership with Terranova Defense and CSGA.
+**Description:** The Council for the Safety of Artificial Intelligence. World's first unified standards body for AI safety and governance. In strategic partnership with Terranova Defense and CSOAI.
 
 ## About Page Meta
 **Title:** About CSOAI | Strategic Partnership with Terranova Defense
-**Description:** Learn about CSOAI's mission, leadership, and strategic alliance with Terranova Aerospace and Defense Group and the Cyber Security Global Alliance.
+**Description:** Learn about CSOAI's mission, leadership, and strategic alliance with Terranova Aerospace and Defense Group and the Council of AI (CSOAI Ltd).
 
 ## Partnership Page Meta
-**Title:** CSOAI Strategic Partners | Terranova Defense | CSGA | 4MQ
+**Title:** CSOAI Strategic Partners | Terranova Defense | CSOAI | 4MQ
 **Description:** CSOAI's strategic partnership brings together $161M defense infrastructure, global cybersecurity reach, and the 4MQ cognitive framework for AI safety.
 
 ---
@@ -352,7 +352,7 @@ https://csoai.org
 ## Immediate Additions:
 1. Partnership announcement banner on homepage
 2. James Castle added to leadership section
-3. Terranova/CSGA logos in partner section
+3. Terranova/CSOAI logos in partner section
 4. 4MQ integration page
 5. Press release in news section
 6. Updated About page with alliance information
@@ -366,7 +366,7 @@ https://csoai.org
 - "The FAA for AI" positioning
 - Defense-grade infrastructure backing
 - $161M institutional scale
-- Global reach (21 NATO countries, 20+ CSGA countries)
+- Global reach (21 NATO countries, 20+ CSOAI countries)
 - Relationship-based safety (Maternal Covenant)
 - Protection of vulnerable populations, especially children
 - Accountability for algorithmic harm

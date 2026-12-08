@@ -107,7 +107,7 @@ export default function HomepageMaster() {
     {
       id: 11,
       title: "Institutional Credibility",
-      description: "Institutional backing from Terranova, CSGA, and 24+ founding council members",
+      description: "Institutional backing from Council of AI, and 24+ founding council members",
       icon: TrendingUp,
       color: "from-lime-500 to-lime-600"
     }
@@ -116,7 +116,7 @@ export default function HomepageMaster() {
   const faqs = [
     {
       q: "How does CSOAI differ from other AI governance platforms?",
-      a: "CSOAI is the only vendor-neutral, 100% transparent platform backed by Terranova Aerospace, CSGA, and 24+ founding council members. Our 52-article charter and 4MQ Protocol create enforceable standards across 21 NATO-friendly countries."
+      a: "CSOAI is the only vendor-neutral, 100% transparent platform backed by Terranova Aerospace, CSOAI, and 24+ founding council members. Our 52-article charter and 4MQ Protocol create enforceable standards across 21 NATO-friendly countries."
     },
     {
       q: "Is CSOAI compliant with EU AI Act requirements?",
@@ -178,7 +178,7 @@ export default function HomepageMaster() {
             </h1>
             
             <p className="text-xl md:text-2xl text-gray-700 font-semibold mt-6 mb-8 max-w-3xl mx-auto">
-              Terranova Aerospace & Defense Group + CSOAI + CSGA
+              Terranova Aerospace & Defense Group + CSOAI + CSOAI
             </p>
             
             <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-12">
@@ -349,7 +349,7 @@ export default function HomepageMaster() {
                 <p className="text-gray-600 text-sm">Vision, governance frameworks, and AI safety expertise</p>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-purple-600 mb-2">CSGA</div>
+                <div className="text-4xl font-bold text-purple-600 mb-2">CSOAI</div>
                 <p className="text-gray-700 font-semibold mb-2">Global Reach</p>
                 <p className="text-gray-600 text-sm">21 NATO-friendly countries and regulatory alignment</p>
               </div>
