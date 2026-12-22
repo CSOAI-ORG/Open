@@ -1,5 +1,5 @@
 ================================================================================
-CSGA PLATFORM SOURCE CODE ORGANIZATION
+CSOAI PLATFORM SOURCE CODE ORGANIZATION
 ================================================================================
 
 Organization Completed: February 9, 2026
@@ -27,7 +27,7 @@ CSGA_Platform_Source/
 │   ├── auth/ (7 files) - Login, Signup, AuthContext, Email verification
 │   ├── training/ (18 files) - Courses, CoursePlayer, QuizComponent, Progress tracking
 │   ├── certification/ (17 files) - Exams, Certificates, Badge/QR code, Verification
-│   ├── casa/ (7 files) - CASA certification specific components
+│   ├── casa/ (7 files) - GSPC readiness assessment (measurement, not certification) specific components
 │   ├── council/ (26 files) - Byzantine Consensus, Council voting, Dashboards
 │   ├── compliance/ (4 files) - Compliance rules engine, Scorecard, Roadmap
 │   ├── watchdog/ (13 files) - Incident reporting, AI safety monitoring
@@ -90,7 +90,7 @@ WATCHDOG & COMPLIANCE
   - IncidentReportForm.tsx, AdminIncidents.tsx
   - Compliance.tsx, ComplianceRulesEngine.tsx, ComplianceScorecard.tsx
 
-CASA CERTIFICATION
+GSPC readiness assessment (measurement, not certification)
   - CASACertification.tsx, CASAProgressDashboard.tsx
   - CEASAIPricing.tsx, CEASAProfessional.tsx
 

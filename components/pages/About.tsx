@@ -130,12 +130,12 @@ export default function About() {
           <h1 className="text-5xl md:text-6xl font-bold mb-8 leading-tight text-gray-900 dark:text-white">
             Strategic Alliance Established
             <br />
-            <span className="text-emerald-600 dark:text-emerald-400">CSOAI + Terranova + CSGA</span>
+            <span className="text-emerald-600 dark:text-emerald-400">CSOAI (Council of AI)</span>
           </h1>
           <p className="text-xl text-gray-700 dark:text-gray-300 leading-relaxed mb-8">
             The Council for the Safety of Artificial Intelligence is establishing the global standard for AI safety, ethics, and governance. 
             With our strategic partnership with <span className="text-emerald-600 dark:text-emerald-300 font-semibold">Terranova Aerospace and Defense Group</span> and 
-            <span className="text-emerald-600 dark:text-emerald-300 font-semibold"> Cyber Security Global Alliance (CSGA)</span>, we now operate at defense-grade scale.
+            <span className="text-emerald-600 dark:text-emerald-300 font-semibold"> Council of AI (CSOAI Ltd)</span>, we now operate at defense-grade scale.
           </p>
           <p className="text-xl text-gray-700 dark:text-gray-300 leading-relaxed mb-8">
             Our Byzantine Council—comprising 33 AI agents across 12 different providers—ensures no single entity controls AI safety decisions. 
@@ -372,7 +372,7 @@ export default function About() {
         <div className="container max-w-4xl">
           <div className="text-center mb-12">
             <Badge className="mb-4 bg-emerald-400/20 text-emerald-300 border-emerald-400/30">Strategic Alliance</Badge>
-            <h2 className="text-4xl font-bold mb-6">Terranova + CSOAI + CSGA</h2>
+            <h2 className="text-4xl font-bold mb-6">Terranova + CSOAI + CSOAI</h2>
             <p className="text-xl text-gray-300 leading-relaxed">
               A historic partnership focused on establishing enforceable, transparent, and globally accessible standards for AI safety, ethics, and governance.
             </p>
@@ -388,7 +388,7 @@ export default function About() {
               <p className="text-gray-300">Governance standards and 33-Agent Byzantine Council for unbiased AI safety assessments</p>
             </Card>
             <Card className="p-6 bg-white/10 border border-white/20">
-              <h3 className="text-xl font-bold mb-3 text-emerald-300">CSGA</h3>
+              <h3 className="text-xl font-bold mb-3 text-emerald-300">CSOAI</h3>
               <p className="text-gray-300">Global operations and reach ensuring compliance across regulatory frameworks worldwide</p>
             </Card>
           </div>
@@ -422,7 +422,7 @@ export default function About() {
               <h3 className="text-2xl font-bold mb-2">Nick Templeman</h3>
               <p className="text-emerald-600 font-semibold mb-4">Founder & CEO</p>
               <p className="text-gray-600 mb-6 leading-relaxed">
-                Founder and Executive Director of CSOAI. Appointed AI Executive Engineer at Terranova and CSGA. Strategic architect of the global alliance for AI safety.
+                Founder and Executive Director of CSOAI. Appointed AI Executive Engineer at Terranova and CSOAI. Strategic architect of the global alliance for AI safety.
               </p>
               <div className="flex gap-4 justify-center">
                 <a href="https://www.linkedin.com/in/nicktempleman/" target="_blank" rel="noopener noreferrer" className="text-emerald-600 hover:text-emerald-700 font-semibold flex items-center gap-2">
@@ -440,7 +440,7 @@ export default function About() {
               <h3 className="text-2xl font-bold mb-2">James Castle</h3>
               <p className="text-blue-600 font-semibold mb-4">Co-Founder & Chairperson</p>
               <p className="text-gray-600 mb-6 leading-relaxed">
-                CEO and Chief Security Officer of Terranova Aerospace and Defense Group. Chairperson of CSGA. Catalyst for transforming CSOAI into institutional reality.
+                CEO and Chief Security Officer of Terranova Aerospace and Defense Group. Chairperson of CSOAI. Catalyst for transforming CSOAI into institutional reality.
               </p>
               <div className="flex gap-4 justify-center">
                 <a href="https://terranova-secdef.com" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 font-semibold flex items-center gap-2">

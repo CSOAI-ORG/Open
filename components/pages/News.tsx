@@ -28,11 +28,11 @@ Terranova Aerospace and Defense Group, in partnership with the Council for the S
 
 **Historic Leadership Appointments:**
 
-**James Castle**, CEO and Chief Security Officer of Terranova Aerospace and Defense Group and Chairperson of the Cyber Security Global Alliance (CSGA), has formally joined CSOAI as **Co-Founder and Chairperson**. In this role, Mr. Castle will provide strategic governance leadership across defense, civilian, academic, and regulatory sectors.
+**James Castle**, CEO and Chief Security Officer of Terranova Aerospace and Defense Group and Chairperson of the Council of AI (CSOAI Ltd), has formally joined CSOAI as **Co-Founder and Chairperson**. In this role, Mr. Castle will provide strategic governance leadership across defense, civilian, academic, and regulatory sectors.
 
 "This is not about market dominance or proprietary control," said James Castle. "This is about trust, accountability, and global stewardship. AI has become a critical infrastructure issue. If we fail to govern it transparently and ethically now, the consequences will be irreversible."
 
-**Nicholas Templeman**, Founder and Executive Director of CSOAI, has been appointed as an **AI Executive Engineer** within the AI Governance Division of both CSGA and Terranova, leading global AI safety policy development and open-source governance architectures.
+**Nicholas Templeman**, Founder and Executive Director of CSOAI, has been appointed as an **AI Executive Engineer** within the AI Governance Division of both CSOAI and Terranova, leading global AI safety policy development and open-source governance architectures.
 
 "AI cannot be governed behind closed doors or owned by a handful of corporations," said Nicholas Templeman. "True safety requires openness, shared responsibility, and public accountability."
 
@@ -49,7 +49,7 @@ CSGAI has developed the world's first fully open-source, vendor-neutral governan
 
 **Launching Global AI Safety Analyst Programs:**
 
-CSGAI and Terranova will jointly introduce AI MOOC programs for individuals seeking to become AI Safety Analysts, with integration through CSGA's international education ecosystem and Terranova's AI Governance Division.
+CSGAI and Terranova will jointly introduce AI MOOC programs for individuals seeking to become AI Safety Analysts, with integration through CSOAI's international education ecosystem and Terranova's AI Governance Division.
 
 **A Global Commitment to Protect Humanity:**
 
@@ -60,7 +60,7 @@ This alliance represents a decisive shift away from closed, opaque AI control mo
 **Learn More:**
 - CSOAI: https://csoai.org
 - Terranova: https://terranova-secdef.com
-- CSGA: https://csga-global.org`,
+- CSOAI: https://councilof.ai
       featured: true,
       category: "Partnership",
       color: "from-blue-500 to-cyan-500",

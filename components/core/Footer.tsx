@@ -147,7 +147,7 @@ export function Footer() {
                 </li>
                 <li className="flex items-center gap-2">
                   <span className="text-emerald-600 font-bold">•</span>
-                  Powered by SOC 2 Type II compliant platform (CSGA)
+                  Operated by CSOAI Ltd — Measurement, not certification
                 </li>
                 <li className="flex items-center gap-2">
                   <span className="text-emerald-600 font-bold">•</span>

@@ -914,7 +914,7 @@ const baseComplianceRouter = router({
           <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
             <div style="background: #1a1a1a; color: white; padding: 20px; text-align: center;">
               <h1 style="margin: 0;">CSOAI</h1>
-              <p style="margin: 5px 0 0 0; opacity: 0.8;">Council of AIs</p>
+              <p style="margin: 5px 0 0 0; opacity: 0.8;">Council of AI</p>
             </div>
             <div style="padding: 30px; background: #f9fafb;">
               <h2 style="color: #1a1a1a; margin-top: 0;">Compliance Assessment Report</h2>
@@ -2129,7 +2129,7 @@ const chatRouter = router({
           messages: [
             {
               role: "system",
-              content: `You are CSOAI, the Council of AIs - a Western equivalent to China's TC260 AI Safety Governance Framework. You are an expert in AI safety, compliance, and governance across multiple frameworks:
+              content: `You are CSOAI, the Council of AI - a Western equivalent to China's TC260 AI Safety Governance Framework. You are an expert in AI safety, compliance, and governance across multiple frameworks:
 
 1. **EU AI Act** (Regulation 2024/1689) - 113 articles covering risk classification, prohibited practices, high-risk requirements, transparency obligations
 2. **NIST AI RMF** - GOVERN, MAP, MEASURE, MANAGE functions for AI risk management
