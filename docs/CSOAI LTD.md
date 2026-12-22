@@ -17,7 +17,7 @@ Web: csoai.org | Company No: 16238498
 
 **TO:**  
 Terranova Defence Solutions Incorporated  
-c/o former external advisor (severed)  
+c/o James Castle  
 CEO & Chief Security Officer  
 Terranova Defense Solutions Incorporated  
 88 Queens Quay West, 25th Floor  
@@ -46,7 +46,7 @@ This offer is made in the spirit of the strategic partnership established betwee
 
 | **Field** | **Details** |
 |-----------|-------------|
-| **Recipient:** | Terranova Defence Solutions Incorporated c/o former external advisor (severed) |
+| **Recipient:** | Terranova Defence Solutions Incorporated c/o James Castle |
 | **Issuing Company:** | CSOAI Ltd (Company No: 16238498) |
 | **Share Class:** | Class A Ordinary Shares |
 | **Equity Percentage:** | Ten Percent (10%) |
